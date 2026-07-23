@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  facturator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    volumes:
+      - facturator_db:/var/www/html/database
+      - facturator_uploads:/var/www/html/api/uploads
+    restart: always
+
+volumes:
+  facturator_db:
+  facturator_uploads:
