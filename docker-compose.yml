@@ -13,5 +13,7 @@ services:
     restart: always
 
 volumes:
-  facturator_db: {}
-  facturator_uploads: {}
+  facturator_db:
+    driver: local
+  facturator_uploads:
+    driver: local
