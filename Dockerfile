@@ -18,7 +18,7 @@ RUN apk add --no-cache \
     libjpeg-turbo-dev \
     freetype-dev \
     && docker-php-ext-configure gd --with-freetype --with-jpeg \
-    && docker-php-ext-install pdo pdo_sqlite pdo_mysql gd
+    && docker-php-ext-install -j$(nproc) pdo_mysql gd
 
 WORKDIR /var/www/html
 
