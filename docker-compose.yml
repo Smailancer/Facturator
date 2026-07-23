@@ -13,5 +13,5 @@ services:
     restart: always
 
 volumes:
-  facturator_db:
-  facturator_uploads:
+  facturator_db: {}
+  facturator_uploads: {}
